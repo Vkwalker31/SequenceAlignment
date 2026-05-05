@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cursor / AI tooling
+.cursor/
+
+# Project outputs / artifacts
+outputs/
+*.png
+*.zip
+*.csv
+report.md
+trained_profile_hmm.pkl
+trained_profile_hmm.json
+
+# Matplotlib cache
+.matplotlib/
+

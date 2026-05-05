@@ -1,0 +1,9 @@
+ифыйnumpy
+biopython
+matplotlib
+seaborn
+pandas
+streamlit
+plotly
+pytest
+tabulate
